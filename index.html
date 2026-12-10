@@ -8,9 +8,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Figtree:wght@400;600;700&display=swap">
 <style>
-  :root { --bg:#f3f8f9; --ink:#0f2a30; --muted:#4f6a70; --line:#c5dadd; --brand:#1f6f7e; --on-brand:#fff; --gold:#f0a830; --err:#b3261e; --paper:#fff; --echo:#8fd0d9; color-scheme: light dark; }
+  :root { --bg:#f7eedd; --ink:#14233a; --muted:#5a6578; --line:#dccfb4; --brand:#1b4484; --on-brand:#fff; --gold:#e0a43f; --err:#b3261e; --paper:#fffaf0; --echo:#3c6fbd; color-scheme: light dark; }
   @media (prefers-color-scheme: dark) {
-    :root { --bg:#0b1a1e; --ink:#e8f3f5; --muted:#9bb5ba; --line:#2a4a52; --brand:#6cc0cf; --on-brand:#08242a; --err:#ff9b94; --echo:#1f6f7e; }
+    :root { --bg:#0e1626; --ink:#eef2f9; --muted:#a3afc4; --line:#2b3a57; --brand:#86aeea; --on-brand:#0a1a33; --err:#ff9b94; --echo:#1b4484; }
   }
   * { box-sizing:border-box; }
   body { margin:0; background:var(--bg); color:var(--ink); font:400 1rem/1.55 Figtree, system-ui, sans-serif; }
@@ -22,7 +22,7 @@
   input[type=text] { width:100%; padding:15px 16px; font:inherit; font-size:1.125rem; color:inherit; background:var(--paper); border:1.5px solid var(--line); border-radius:12px; transition:border-color .15s, box-shadow .15s; }
   @media (prefers-color-scheme: dark) { input[type=text] { background:transparent; } }
   input[type=text]::placeholder { color:var(--muted); opacity:.7; }
-  input[type=text]:focus-visible { outline:2px solid var(--brand); outline-offset:2px; border-color:var(--gold); box-shadow:0 0 0 5px rgba(240,168,48,.22); }
+  input[type=text]:focus-visible { outline:2px solid var(--brand); outline-offset:2px; border-color:var(--gold); box-shadow:0 0 0 5px rgba(224,164,63,.25); }
   .hint { margin:8px 0 24px; color:var(--muted); font-size:.875rem; }
   .actions { display:flex; gap:12px; flex-wrap:wrap; }
   button { padding:14px 22px; font:inherit; font-weight:600; border-radius:12px; border:1.5px solid var(--brand); background:var(--brand); color:var(--on-brand); cursor:pointer; transition:transform .12s, opacity .15s; }
@@ -34,7 +34,7 @@
   #msg { min-height:1.5em; margin:14px 0 0; color:var(--err); font-weight:600; }
   .sheet { position:relative; }
   .sheet::before { content:""; position:absolute; inset:0; transform:translate(16px,16px); background:var(--echo); border-radius:14px; opacity:.55; }
-  .sheet canvas { position:relative; display:block; width:100%; height:auto; background:var(--paper); border-radius:14px; box-shadow:0 30px 60px -30px rgba(15,42,48,.45); }
+  .sheet canvas { position:relative; display:block; width:100%; height:auto; background:var(--paper); border-radius:14px; box-shadow:0 30px 60px -30px rgba(20,35,58,.45); }
   @media (max-width:900px) { main { grid-template-columns:minmax(0,1fr); gap:48px; padding:32px 20px 56px; min-height:0; } .sheet { margin-right:16px; } }
   @media (prefers-reduced-motion: reduce) { * { transition:none !important; } }
 </style>
@@ -63,15 +63,15 @@
 <script>
 // ---- CONFIG: adjust these to match your template ----
 const CONFIG = {
-  templateSrc: "template.jpg",  // same folder as this file
+  templateSrc: "template.jpeg",  // same folder as this file
   x: 0.5,                        // horizontal centre of the name (fraction of width)
-  baselineY: 0.482,              // baseline of the name (fraction of height), just above the gold line
+  baselineY: 0.483,              // baseline of the name (fraction of height), just above the gold line
   maxWidth: 0.8,                 // name may use at most this fraction of the width
   fontFamily: "'DM Serif Display', Georgia, serif",
   fontWeight: "400",
   fontSize: 0.11,                // fraction of image HEIGHT; shrinks automatically for long names
   minFontSize: 0.04,
-  color: "#3b8e9d"
+  color: "#325170"
 };
 // -----------------------------------------------------
 
